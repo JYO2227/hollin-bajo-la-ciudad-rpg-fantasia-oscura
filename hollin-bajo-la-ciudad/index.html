@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hollín: bajo la ciudad</title>
+<meta name="description" content="Ficción interactiva breve: baja a Hollín, pierde pedazos de ti y decide qué nombre merece la puerta.">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hollín: bajo la ciudad">
+<meta property="og:description" content="Una ficción interactiva sobre el hambre, la memoria y lo que queda debajo de la ciudad.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+
+<main>
+  <header class="top">
+    <h1>Hollín: bajo la ciudad</h1>
+    <button id="newGame" class="reset" type="button" aria-label="Empezar una partida nueva" title="Nueva partida">↺</button>
+  </header>
+
+  <div id="hud" aria-label="Estado del personaje"></div>
+  <div id="gap" aria-hidden="true"></div>
+
+  <section id="panel">
+    <div id="log" role="log" aria-live="polite" aria-relevant="additions text"></div>
+    <nav id="ch" aria-label="Acciones disponibles"></nav>
+    <p class="ayuda">Elige con el ratón o pulsa <kbd>1</kbd>–<kbd>9</kbd>. <kbd>R</kbd> reinicia al terminar.</p>
+  </section>
+</main>
+
+<noscript>Esta historia necesita JavaScript para moverse. Vuelve a activarlo y bajo contigo.</noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/atmosphere.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
